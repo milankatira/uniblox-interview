@@ -1,0 +1,15 @@
+node_modules
+.env
+# Compiled output
+dist/
+build/
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log
+# macOS
+.DS_Store
+# Coverage directory
+coverage/
+# TypeScript build info
+*.tsbuildinfo
